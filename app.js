@@ -4,7 +4,7 @@ const baseballFields = [
     {
         id: 1,
         name: "Sunset Community Park",
-        location: "Oakland, CA",
+        location: "Stockton, CA",
         image: "https://images.unsplash.com/photo-1471295252802-7708b763f38e?w=800&h=600&fit=crop",
         healthRating: 92,
         healthLabel: "Excellent",
